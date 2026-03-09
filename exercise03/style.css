@@ -1,0 +1,23 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.box {
+    background-color: #222222;
+    color: white;
+    padding: 20px ;
+}
+
+@media screen and (max-width:768px) {
+    .footer {
+        grid-template-columns: 1fr;
+    }
+    
+}
